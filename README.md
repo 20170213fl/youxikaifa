@@ -44,3 +44,5 @@
 
 ## 资源合集
 - [fmhy/FMHY](https://github.com/fmhy/FMHY) — FMHY 免费资源合集（16.9k）
+
+- [HRuiCcc/RuiC-PoseAtlas](https://github.com/HRuiCcc/RuiC-PoseAtlas) — 姿态+衣装双图鉴：288组人体姿态×5视角×1439张人台线稿，1407套衣装，三语筛选下载PNG，纯静态可本地部署。代码MIT，图片不在MIT内，可作创作/商用参考，禁止再分发图片数据。
